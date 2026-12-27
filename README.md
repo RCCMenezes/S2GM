@@ -12,14 +12,14 @@ Página para encomendar e descarregar mosaicos Sentinel-2 do S2GM (Sentinel-2 Gl
    - Abre https://s2gm.land.copernicus.eu e carrega no botão de início de sessão, no canto superior direito.
    - Escolhe o registo, preenche o formulário e confirma a conta no link que recebes por email.
    - A API usa o mesmo utilizador e a mesma palavra-passe do site. Não há chave à parte.
-4. **O ficheiro `cred.txt`, na pasta acima da aplicação**, com duas linhas: na 1.ª o utilizador, na 2.ª a palavra-passe. O `credenciais.txt` é um exemplo com dados fictícios: copia-o para a pasta acima com o nome `cred.txt` e escreve lá a tua conta. Nunca ponhas o `cred.txt` no GitHub.
+4. **O ficheiro `credenciais.txt`, na pasta acima da aplicação**, com duas linhas: na 1.ª o utilizador, na 2.ª a palavra-passe. O `credenciais.txt` desta pasta é só um exemplo com dados fictícios: copia-o para a pasta acima e escreve a tua conta nessa cópia. Nunca escrevas a conta real no exemplo, porque ele está no GitHub.
 5. **Ligação à internet**, para o S2GM e para o mapa e a procura de lugares do OpenStreetMap. O OpenStreetMap não pede conta.
 
 As pastas ficam assim:
 
 ```
 copernicus_mosaic/
-├── cred.txt          (a tua conta)
+├── credenciais.txt   (a tua conta)
 ├── S2GM/             (esta aplicação)
 └── ...               (os mosaicos descarregados)
 ```
@@ -44,11 +44,11 @@ Se fechares a janela preta, o pedido continua no S2GM. Descarrega-o depois em «
 - `app.py`: a página
 - `s2gm.py`: ligação ao S2GM (API descrita no capítulo 5 do manual), procura do lugar no OpenStreetMap e descarga
 - `assets/estilo.css`: aspeto da página
-- `credenciais.txt`: exemplo do `cred.txt`, com dados fictícios
+- `credenciais.txt`: exemplo com dados fictícios
 - `requirements.txt`: pacotes de Python (`pip install -r requirements.txt`)
 - `docs/aplicacao.png`: imagem da aplicação
 
-A conta vem de `cred.txt`, na pasta acima (1.ª linha: utilizador; 2.ª linha: palavra-passe). Os mosaicos ficam também na pasta acima, cada um na sua pasta.
+A conta vem de `credenciais.txt`, na pasta acima (1.ª linha: utilizador; 2.ª linha: palavra-passe). Os mosaicos ficam também na pasta acima, cada um na sua pasta.
 
 ## Limites do S2GM
 

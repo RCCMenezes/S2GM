@@ -18,7 +18,7 @@ truststore.inject_into_ssl()
 API = "https://s2gm.land.copernicus.eu/api/v1"
 NOMINATIM = "https://nominatim.openstreetmap.org/search"
 PASTA = Path(__file__).resolve().parent.parent  # D:\ALL\copernicus_mosaic
-CREDENCIAIS = PASTA / "cred.txt"
+CREDENCIAIS = PASTA / "credenciais.txt"
 INTERVALO = 30  # segundos entre consultas do estado de um pedido
 ESPERA = (30, 120)  # segundos: ligar, receber
 PRONTO = ("Done", "Partially completed")
@@ -57,7 +57,7 @@ def pedir(metodo, caminho, **opcoes):
     except requests.RequestException as e:
         raise ErroS2GM(f"Não consegui ligar ao S2GM ({type(e).__name__}).") from e
     if r.status_code in (401, 403):
-        raise ErroS2GM("O S2GM recusou a conta. Verifica o utilizador e a palavra-passe no cred.txt.")
+        raise ErroS2GM("O S2GM recusou a conta. Verifica o utilizador e a palavra-passe no credenciais.txt.")
     if r.status_code >= 400:
         try:
             texto = r.json().get("error") or r.text
