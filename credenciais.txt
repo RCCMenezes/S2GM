@@ -1,0 +1,2 @@
+utilizador_exemplo
+palavra_passe_exemplo
