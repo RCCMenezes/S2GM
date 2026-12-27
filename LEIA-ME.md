@@ -2,6 +2,8 @@
 
 Página para encomendar e descarregar mosaicos Sentinel-2 do S2GM (Sentinel-2 Global Mosaic, do Copernicus).
 
+![Página da aplicação](Sem%20t%C3%ADtulo.png)
+
 ## O que é preciso
 
 1. **Windows com Python 3.11 ou mais recente.** Na instalação do Python, marca a opção que o acrescenta ao PATH, porque o `INICIAR.bat` chama `python`.
@@ -44,6 +46,7 @@ Se fechares a janela preta, o pedido continua no S2GM. Descarrega-o depois em «
 - `assets/estilo.css`: aspeto da página
 - `credenciais.txt`: exemplo do `cred.txt`, com dados fictícios
 - `requirements.txt`: pacotes de Python (`pip install -r requirements.txt`)
+- `Sem título.png`: imagem da aplicação
 
 A conta vem de `cred.txt`, na pasta acima (1.ª linha: utilizador; 2.ª linha: palavra-passe). Os mosaicos ficam também na pasta acima, cada um na sua pasta.
 
