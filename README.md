@@ -55,3 +55,7 @@ A conta vem de `credenciais.txt`, na pasta acima (1.ª linha: utilizador; 2.ª l
 - Área até 10 x 10 graus por pedido.
 - Quota inicial de 10 pedidos por dia para cada conta nova. Para a aumentar, escreve ao apoio do S2GM: support-s2gm@acri-st.fr (manual do S2GM, versão 2.7, secção 7.4).
 - Um pedido igual a outro já feito é recusado.
+
+## Licença
+
+O código está sob a licença [MIT](LICENSE), de Ronaldo. Os mosaicos do S2GM e os dados do OpenStreetMap seguem as condições das respetivas fontes.
